@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://demiralpozturk.github.io/"><img src="https://img.shields.io/badge/Website-demiralpozturk.github.io-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/demiralp-%C3%B6zt%C3%BCrk/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=demiralpozturk&color=2f81f7&style=flat-square&label=Profile+views" alt="Profile views" />
   <a href="https://github.com/demiralpozturk?tab=followers"><img src="https://img.shields.io/github/followers/demiralpozturk?label=Follow&style=flat-square&color=2f81f7" alt="Follow" /></a>
@@ -56,6 +57,8 @@ Fikirden canlıya, uçtan uca. Satış ekibinin her gün kullandığı arama ve 
 | 🇹🇷 [**turkiye-mcp**](https://github.com/demiralpozturk/turkiye-mcp) | MCP server that gives Claude, Cursor and other AI assistants Turkish public data: TCMB exchange rates, Resmî Gazete search, supermarket prices, public holidays, provinces & districts, TCKN/VKN/IBAN validation. |
 | 💰 [**cc-token-saver**](https://github.com/demiralpozturk/cc-token-saver) | Claude Code plugin that cuts wasted tokens: blocks lockfile/minified/build-output reads, trims noisy command output, catches repeated reads, shows session cost. Measured: 25,000 → 312 tokens on a lockfile read. |
 | 🧾 [**e-fatura-ubl-tr**](https://github.com/demiralpozturk/e-fatura-ubl-tr) | Python library to build and validate Turkish e-Fatura / e-Arşiv invoices (UBL-TR 1.2). Sample invoices pass GİB's official XSD and schematron. |
+| 🔔 [**resmi-gazete-action**](https://github.com/demiralpozturk/resmi-gazete-action) | GitHub Action that watches the Official Gazette for your keywords or categories and notifies Slack, Discord, Telegram or opens an issue. |
+| 🔢 [**turkce-yaziyla**](https://github.com/demiralpozturk/turkce-yaziyla) | Zero-dependency TypeScript library for Turkish number and money words ("YALNIZ BİNİKİYÜZELLİ TL OTUZ KR"), ordinals and parsing. 100% test coverage. |
 | 📚 [**awesome-turkiye-acik-veri**](https://github.com/demiralpozturk/awesome-turkiye-acik-veri) | Curated list of 128 verified Turkish open data sources and public APIs, with weekly link checks. |
 | 📄 [**offline-pdf**](https://github.com/demiralpozturk/offline-pdf) | Free, open-source PDF toolkit for Windows with 15 tools: merge, split, compress, reorder, watermark, protect and more. 100% offline: your files never leave your computer. [Download](https://github.com/demiralpozturk/offline-pdf/releases/latest) |
 | 🎙️ [**video-transkript**](https://github.com/demiralpozturk/video-transkript) | Desktop speech-to-text studio for Turkish (Whisper): batch transcription with live timestamps, TXT/SRT/VTT export, resume support. Runs locally. [Download](https://github.com/demiralpozturk/video-transkript/releases/latest) |
