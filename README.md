@@ -53,6 +53,10 @@ Fikirden canlıya, uçtan uca. Satış ekibinin her gün kullandığı arama ve 
 
 | Project | |
 |---|---|
+| 🇹🇷 [**turkiye-mcp**](https://github.com/demiralpozturk/turkiye-mcp) | MCP server that gives Claude, Cursor and other AI assistants Turkish public data: TCMB exchange rates, Resmî Gazete search, supermarket prices, public holidays, provinces & districts, TCKN/VKN/IBAN validation. |
+| 💰 [**cc-token-saver**](https://github.com/demiralpozturk/cc-token-saver) | Claude Code plugin that cuts wasted tokens: blocks lockfile/minified/build-output reads, trims noisy command output, catches repeated reads, shows session cost. Measured: 25,000 → 312 tokens on a lockfile read. |
+| 🧾 [**e-fatura-ubl-tr**](https://github.com/demiralpozturk/e-fatura-ubl-tr) | Python library to build and validate Turkish e-Fatura / e-Arşiv invoices (UBL-TR 1.2). Sample invoices pass GİB's official XSD and schematron. |
+| 📚 [**awesome-turkiye-acik-veri**](https://github.com/demiralpozturk/awesome-turkiye-acik-veri) | Curated list of 128 verified Turkish open data sources and public APIs, with weekly link checks. |
 | 📄 [**offline-pdf**](https://github.com/demiralpozturk/offline-pdf) | Free, open-source PDF toolkit for Windows with 15 tools: merge, split, compress, reorder, watermark, protect and more. 100% offline: your files never leave your computer. [Download](https://github.com/demiralpozturk/offline-pdf/releases/latest) |
 | 🎙️ [**video-transkript**](https://github.com/demiralpozturk/video-transkript) | Desktop speech-to-text studio for Turkish (Whisper): batch transcription with live timestamps, TXT/SRT/VTT export, resume support. Runs locally. [Download](https://github.com/demiralpozturk/video-transkript/releases/latest) |
 | 🛒 [**market-scraper**](https://github.com/demiralpozturk/market-scraper) | Daily price comparison of 6 Turkish supermarkets. Open JSON data + [live page](https://demiralpozturk.github.io/market-scraper/). |
